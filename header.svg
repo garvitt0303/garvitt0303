@@ -1,1 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" 
+     width="1000" height="300" 
+     viewBox="0 0 1000 300">
+
+  <defs>
+    <linearGradient id="background" x1="0%" y1="0%" 
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080e19"/>
+      <stop offset="100%" stop-color="#142b49"/>
+    </linearGradient>
+
+    <clipPath id="banner">
+      <rect width="1000" height="300" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#banner)">
+
+    <!-- Background -->
+    <rect width="1000" height="300" 
+          fill="url(#background)"/>
+
+    <!-- Decorative circles -->
+    <g fill="none" stroke="#6a9bd2" opacity="0.08">
+      <circle cx="920" cy="150" r="50"/>
+      <circle cx="920" cy="150" r="80"/>
+      <circle cx="920" cy="150" r="110"/>
+      <circle cx="920" cy="150" r="140"/>
+      <circle cx="920" cy="150" r="170"/>
+      <circle cx="920" cy="150" r="200"/>
+      <circle cx="920" cy="150" r="230"/>
+      <circle cx="920" cy="150" r="260"/>
+      <circle cx="920" cy="150" r="290"/>
+    </g>
+
+    <!-- Blue accent line -->
+    <rect x="55" y="60" width="4" height="180"
+          rx="2" fill="#75baff"/>
+
+    <!-- Introduction -->
+    <g font-family="Segoe UI, Arial, sans-serif">
+
+      <text x="85" y="85" font-size="15"
+            letter-spacing="5" fill="#82b8ed">
+        HELLO WORLD, I'M
+        <animate attributeName="opacity"
+                 values="0;1" dur="1s" fill="freeze"/>
+      </text>
+
+      <!-- Name -->
+      <text x="80" y="170" font-size="90"
+            font-weight="700" fill="#f0f5ff">
+        Garvit.
+        <animate attributeName="opacity"
+                 values="0;1" dur="1.5s" fill="freeze"/>
+      </text>
+
+      <!-- Subtitle -->
+      <text x="85" y="208" font-size="21"
+            fill="#afc4df">
+        Computer Engineering Student
+        <animate attributeName="opacity"
+                 values="0;1" dur="2s" fill="freeze"/>
+      </text>
+
+      <text x="85" y="238" font-size="19"
+            fill="#82b8ed">
+        Aspiring Software Developer
+        <animate attributeName="opacity"
+                 values="0;1" dur="2.5s" fill="freeze"/>
+      </text>
+
+    </g>
+
+    <!-- Coding symbol -->
+    <text x="875" y="180" font-size="100"
+          font-family="monospace"
+          text-anchor="middle"
+          fill="#82b8ed" opacity="0.3">
+      &lt;/&gt;
+      <animate attributeName="opacity"
+               values="0.15;0.4;0.15"
+               dur="5s"
+               repeatCount="indefinite"/>
+    </text>
+
+  </g>
+</svg>
 
