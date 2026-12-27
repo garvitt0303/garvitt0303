@@ -13,12 +13,17 @@
 
 ## 👨‍💻 About Me
 
+<img align="right" alt="Coding Animation" width="280" src="./coding.gif"/>
+
 - 🎓 B.Tech Computer Engineering student
 - 💻 Interested in Software and Web Development
 - 🤖 Exploring Generative AI and Prompt Engineering
 - 🚀 Passionate about building practical applications
 - 🌱 Continuously improving my technical skills
 - 🤝 Open to internships and learning opportunities
+
+<br clear="both"/>
+
 
 ---
 
