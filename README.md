@@ -27,6 +27,14 @@
 
 ---
 
+## ⚡ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,js,kotlin,html,css,react,nodejs,express,mongodb,firebase,git,github,vscode,vercel&perline=8&theme=dark" />
+</p>
+
+---
+
 ## 🛠️ Technologies & Tools
 
 ### Programming Languages
